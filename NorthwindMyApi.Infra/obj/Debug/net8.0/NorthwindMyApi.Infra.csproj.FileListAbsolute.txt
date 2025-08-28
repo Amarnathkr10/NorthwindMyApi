@@ -1,0 +1,17 @@
+C:\Users\VSOFT\Documents\StudyMaterial\NorthwindMyApi\NorthwindMyApi.Infra\obj\Debug\net8.0\NorthwindMyApi.Infra.csproj.AssemblyReference.cache
+C:\Users\VSOFT\Documents\StudyMaterial\NorthwindMyApi\NorthwindMyApi.Infra\obj\Debug\net8.0\NorthwindMyApi.Infra.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\VSOFT\Documents\StudyMaterial\NorthwindMyApi\NorthwindMyApi.Infra\obj\Debug\net8.0\NorthwindMyApi.Infra.AssemblyInfoInputs.cache
+C:\Users\VSOFT\Documents\StudyMaterial\NorthwindMyApi\NorthwindMyApi.Infra\obj\Debug\net8.0\NorthwindMyApi.Infra.AssemblyInfo.cs
+C:\Users\VSOFT\Documents\StudyMaterial\NorthwindMyApi\NorthwindMyApi.Infra\obj\Debug\net8.0\NorthwindMyApi.Infra.csproj.CoreCompileInputs.cache
+C:\Users\VSOFT\Documents\StudyMaterial\NorthwindMyApi\NorthwindMyApi.Infra\bin\Debug\net8.0\NorthwindMyApi.Infra.deps.json
+C:\Users\VSOFT\Documents\StudyMaterial\NorthwindMyApi\NorthwindMyApi.Infra\bin\Debug\net8.0\NorthwindMyApi.Infra.runtimeconfig.json
+C:\Users\VSOFT\Documents\StudyMaterial\NorthwindMyApi\NorthwindMyApi.Infra\bin\Debug\net8.0\NorthwindMyApi.Infra.dll
+C:\Users\VSOFT\Documents\StudyMaterial\NorthwindMyApi\NorthwindMyApi.Infra\bin\Debug\net8.0\NorthwindMyApi.Infra.pdb
+C:\Users\VSOFT\Documents\StudyMaterial\NorthwindMyApi\NorthwindMyApi.Infra\bin\Debug\net8.0\NorthwindMyApi.Application.dll
+C:\Users\VSOFT\Documents\StudyMaterial\NorthwindMyApi\NorthwindMyApi.Infra\bin\Debug\net8.0\NorthwindMyApi.Application.pdb
+C:\Users\VSOFT\Documents\StudyMaterial\NorthwindMyApi\NorthwindMyApi.Infra\obj\Debug\net8.0\Northwin.C768AA8E.Up2Date
+C:\Users\VSOFT\Documents\StudyMaterial\NorthwindMyApi\NorthwindMyApi.Infra\obj\Debug\net8.0\NorthwindMyApi.Infra.dll
+C:\Users\VSOFT\Documents\StudyMaterial\NorthwindMyApi\NorthwindMyApi.Infra\obj\Debug\net8.0\refint\NorthwindMyApi.Infra.dll
+C:\Users\VSOFT\Documents\StudyMaterial\NorthwindMyApi\NorthwindMyApi.Infra\obj\Debug\net8.0\NorthwindMyApi.Infra.pdb
+C:\Users\VSOFT\Documents\StudyMaterial\NorthwindMyApi\NorthwindMyApi.Infra\obj\Debug\net8.0\NorthwindMyApi.Infra.genruntimeconfig.cache
+C:\Users\VSOFT\Documents\StudyMaterial\NorthwindMyApi\NorthwindMyApi.Infra\obj\Debug\net8.0\ref\NorthwindMyApi.Infra.dll

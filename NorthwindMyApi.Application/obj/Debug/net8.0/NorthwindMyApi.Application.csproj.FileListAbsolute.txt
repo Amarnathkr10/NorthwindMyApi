@@ -1,0 +1,14 @@
+C:\Users\VSOFT\Documents\StudyMaterial\NorthwindMyApi\NorthwindMyApi.Application\obj\Debug\net8.0\NorthwindMyApi.Application.csproj.AssemblyReference.cache
+C:\Users\VSOFT\Documents\StudyMaterial\NorthwindMyApi\NorthwindMyApi.Application\obj\Debug\net8.0\NorthwindMyApi.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\VSOFT\Documents\StudyMaterial\NorthwindMyApi\NorthwindMyApi.Application\obj\Debug\net8.0\NorthwindMyApi.Application.AssemblyInfoInputs.cache
+C:\Users\VSOFT\Documents\StudyMaterial\NorthwindMyApi\NorthwindMyApi.Application\obj\Debug\net8.0\NorthwindMyApi.Application.AssemblyInfo.cs
+C:\Users\VSOFT\Documents\StudyMaterial\NorthwindMyApi\NorthwindMyApi.Application\obj\Debug\net8.0\NorthwindMyApi.Application.csproj.CoreCompileInputs.cache
+C:\Users\VSOFT\Documents\StudyMaterial\NorthwindMyApi\NorthwindMyApi.Application\bin\Debug\net8.0\NorthwindMyApi.Application.deps.json
+C:\Users\VSOFT\Documents\StudyMaterial\NorthwindMyApi\NorthwindMyApi.Application\bin\Debug\net8.0\NorthwindMyApi.Application.runtimeconfig.json
+C:\Users\VSOFT\Documents\StudyMaterial\NorthwindMyApi\NorthwindMyApi.Application\bin\Debug\net8.0\NorthwindMyApi.Application.dll
+C:\Users\VSOFT\Documents\StudyMaterial\NorthwindMyApi\NorthwindMyApi.Application\bin\Debug\net8.0\NorthwindMyApi.Application.pdb
+C:\Users\VSOFT\Documents\StudyMaterial\NorthwindMyApi\NorthwindMyApi.Application\obj\Debug\net8.0\NorthwindMyApi.Application.dll
+C:\Users\VSOFT\Documents\StudyMaterial\NorthwindMyApi\NorthwindMyApi.Application\obj\Debug\net8.0\refint\NorthwindMyApi.Application.dll
+C:\Users\VSOFT\Documents\StudyMaterial\NorthwindMyApi\NorthwindMyApi.Application\obj\Debug\net8.0\NorthwindMyApi.Application.pdb
+C:\Users\VSOFT\Documents\StudyMaterial\NorthwindMyApi\NorthwindMyApi.Application\obj\Debug\net8.0\NorthwindMyApi.Application.genruntimeconfig.cache
+C:\Users\VSOFT\Documents\StudyMaterial\NorthwindMyApi\NorthwindMyApi.Application\obj\Debug\net8.0\ref\NorthwindMyApi.Application.dll
